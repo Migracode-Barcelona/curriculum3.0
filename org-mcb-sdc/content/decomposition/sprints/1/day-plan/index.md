@@ -13,10 +13,10 @@ time = "90"
 [[blocks]]
 name = "Morning break"
 src = "blocks/morning-break"
-[[blocks]]
-name = "CV Personal Statement Matching"
-src = "cv-personal-statement-matching"
-time = "30"
+# [[blocks]]
+# name = "CV Personal Statement Matching"
+# src = "cv-personal-statement-matching"
+# time = "30"
 [[blocks]]
 name = "Study Group"
 src = "blocks/study-group"

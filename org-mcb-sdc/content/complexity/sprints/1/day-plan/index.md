@@ -13,9 +13,9 @@ time = "90"
 [[blocks]]
 name = "Morning break"
 src = "blocks/morning-break"
-[[blocks]]
-name = "Discussion: Technical Interviews"
-src = "blocks/discuss-technical-interviews"
+# [[blocks]]
+# name = "Discussion: Technical Interviews"
+# src = "blocks/discuss-technical-interviews"
 [[blocks]]
 name = "Study Group"
 src = "blocks/study-group"
