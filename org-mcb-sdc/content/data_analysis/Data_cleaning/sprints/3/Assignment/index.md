@@ -1,0 +1,9 @@
++++
+title = "Assignment"
+menu_level = ["sprint"]
+weight = 2
+time = 90
+
++++
+## open the link bellow, do the assignment and save it to your machine!
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1t9SOLDqiz7nbxkcOh6RpbTZkMwia0fb1)

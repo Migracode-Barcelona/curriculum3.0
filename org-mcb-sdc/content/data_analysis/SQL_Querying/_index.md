@@ -1,7 +1,7 @@
 +++
-title = "Data Cleaning"
+title = "SQL Querying"
 description = "Transform and validate real property sales data with repeatable checks."
-layout = "module"
+layout = "data-analysis-module"
 emoji = "🪆"
 menu = ["syllabus", "core", "Data Analysis"]
 weight = "6"
