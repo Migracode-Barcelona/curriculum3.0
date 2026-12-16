@@ -1,0 +1,23 @@
+// At tablet widths, put the larger SDC and Data Analysis groups side by side;
+// give the short Start Here group its own row.
+@media (min-width: 700px) {
+  .c-map__block {
+    flex: 1 1 calc((100% - var(--theme-spacing--gutter)) / 2);
+    min-width: 0;
+  }
+
+  .c-map__block:first-of-type {
+    flex-basis: 100%;
+  }
+}
+
+// At desktop widths, all three course-map sections fit in one row.
+@media (min-width: 1100px) {
+  .c-map__block {
+    flex: 1 1 calc((100% - 2 * var(--theme-spacing--gutter)) / 3);
+  }
+
+  .c-map__block:first-of-type {
+    flex-basis: calc((100% - 2 * var(--theme-spacing--gutter)) / 3);
+  }
+}

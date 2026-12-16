@@ -1,18 +1,6 @@
 {{ $menusToMap := . }}
 {{ $animation := default true site.Home.Params.animation }}
 {{ $menuPrefixToStrip := site.Home.Params.menu_prefix_to_strip }}
-{{ $sections := slice }}
-
-{{ range $menuName := $menusToMap }}
-  {{ if ne $menuName "Data Analysis" }}
-    {{ $section := dict "title" $menuName "values" (index site.Menus $menuName) }}
-    {{ $sections = append $section $sections }}
-  {{ end }}
-{{ end }}
-
-{{ $params := dict "sections" $sections "animation" $animation "menu_prefix_to_strip" $menuPrefixToStrip }}
-{{ partial "map-common.html" $params }}
-
 {{ $modules := slice
   (dict "title" "Python and Pandas" "url" "/data_analysis/" "description" "Learn Python basics & use Pandas to read files, inspect and clean data, compare groups, and combine tables." "emoji" "🐼")
   (dict "title" "SQL Querying" "url" "/data_analysis/sql_querying/" "description" "Transform and validate real property sales data with repeatable checks." "emoji" "🪆")
@@ -20,20 +8,20 @@
   (dict "title" "Statistics & Visualisation" "url" "/data_analysis/statistics__visualisation/" "description" "Explore data with statistics and communicate findings through visualisations." "emoji" "📊")
   (dict "title" "Capstone Project" "url" "/data_analysis/capstone_project/" "description" "Apply your data analysis skills in a final project." "emoji" "🏁")
 }}
+{{ $sections := slice }}
 
-<div class="c-map">
-  <section class="c-map__block">
-    <h2 class="e-heading c-map__title">📍2: Data Analysis</h2>
-    <ol class="c-map__timeline">
-      {{ range $index, $module := $modules }}
-        <li class="c-map__stop" style="--layer:{{ sub (len $modules) (add $index 1) }}">
-          <a class="c-card" href="{{ $module.url }}">
-            <h3 class="c-card__title">{{ $module.title }}</h3>
-            <p class="c-card__description c-card__description{{ if $animation }}-animation{{ else }}-noanimation{{ end }}">{{ $module.description }}</p>
-            <div class="c-card__image c-emoji">{{ $module.emoji }}</div>
-          </a>
-        </li>
-      {{ end }}
-    </ol>
-  </section>
-</div>
+{{ range $menuName := $menusToMap }}
+  {{ $values := index site.Menus $menuName }}
+  {{ if eq $menuName "Data Analysis" }}
+    {{ $values = slice }}
+    {{ range $modules }}
+      {{ $page := dict "RelPermalink" .url "Description" .description "Params" (dict "emoji" .emoji) }}
+      {{ $values = $values | append (dict "Name" .title "Page" $page) }}
+    {{ end }}
+  {{ end }}
+  {{ $section := dict "title" $menuName "values" $values }}
+  {{ $sections = append $section $sections }}
+{{ end }}
+
+{{ $params := dict "sections" $sections "animation" $animation "menu_prefix_to_strip" $menuPrefixToStrip }}
+{{ partial "map-common.html" $params }}
