@@ -1,8 +1,8 @@
 +++
 title = "SQL Querying"
-description = "Transform and validate real property sales data with repeatable checks."
+description = "Query connected e-commerce tables using joins and window functions."
 layout = "data-analysis-module"
 emoji = "🪆"
 menu = ["syllabus", "core", "Data Analysis"]
-weight = "6"
+weight = "7"
 +++

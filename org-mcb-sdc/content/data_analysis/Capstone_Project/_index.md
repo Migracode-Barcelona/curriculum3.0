@@ -1,6 +1,6 @@
 +++
 title = "Capstone Project"
-description = "Apply your data analysis skills in a final project."
+description = "Analyse a new dataset and present your findings."
 layout = "data-analysis-module"
 emoji = "🏁"
 menu = ["syllabus", "core", "Data Analysis"]

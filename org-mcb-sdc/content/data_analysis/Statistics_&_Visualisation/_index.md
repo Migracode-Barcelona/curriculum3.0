@@ -1,8 +1,8 @@
 +++
 title = "Statistics & Visualisation"
-description = "Explore data with statistics and communicate findings through visualisations."
+description = "Spot patterns with statistics and charts in Matplotlib and Seaborn."
 layout = "data-analysis-module"
 emoji = "📊"
 menu = ["syllabus", "core", "Data Analysis"]
-weight = "8"
+weight = "9"
 +++
