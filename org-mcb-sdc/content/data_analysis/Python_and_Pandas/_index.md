@@ -4,5 +4,5 @@ description = "Learn Python basics and use Pandas to explore and clean data."
 layout = "data-analysis-module"
 emoji = "🐼"
 menu = ["syllabus", "core", "Data Analysis"]
-weight = "6"
+weight = "1"
 +++

@@ -1,8 +1,7 @@
 +++
 title = "Sprint 2"
-description = "The plan for this sprint"
+description = "Combining Data"
 layout = "sprint"
 menu_level = ["module"]
 weight = 2
-theme = "Caches and trade-offs"
 +++

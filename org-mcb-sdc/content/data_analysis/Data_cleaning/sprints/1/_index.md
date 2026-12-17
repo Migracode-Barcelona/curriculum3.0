@@ -1,8 +1,8 @@
 +++
 title = "Sprint 1"
-description = "The plan for this sprint"
+description = "Grouping and aggregation"
 layout = "sprint"
 menu_level = ["module"]
-weight = 1
-theme = "Memory and CPU"
+weight = 2
+theme = ""
 +++

@@ -1,5 +1,5 @@
 +++
-title = "Python Structures and Error Handling"
+title = "Theory"
 menu_level = ["sprint"]
 weight = 1
 time = 90
