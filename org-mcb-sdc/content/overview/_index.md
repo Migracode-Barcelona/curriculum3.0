@@ -1,5 +1,5 @@
 +++
-title = "Course overview"
+title = "SDC Course overview"
 layout = "overview"
 overview_menu = "SDC"
 menus = ["start here"]
